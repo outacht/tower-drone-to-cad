@@ -1,0 +1,13 @@
+model,class,boxes,AP50 mean (%),AP50 std (%)
+YOLOv5s,antenna,227,69.5,2.9
+YOLOv5s,mw,116,67.0,2.6
+YOLOv5s,rru,199,33.4,6.0
+YOLOv8s,antenna,227,69.2,0.9
+YOLOv8s,mw,116,67.2,1.9
+YOLOv8s,rru,199,31.7,6.0
+YOLO26s,antenna,227,73.1,1.0
+YOLO26s,mw,116,68.9,1.2
+YOLO26s,rru,199,36.2,2.9
+YOLO26s (lr0.005),antenna,227,76.5,4.4
+YOLO26s (lr0.005),mw,116,69.0,0.5
+YOLO26s (lr0.005),rru,199,37.7,5.3

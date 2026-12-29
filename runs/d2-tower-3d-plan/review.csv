@@ -1,0 +1,7 @@
+id,status,note
+A3,repeat,Same panel as A2
+A4,repeat,Same antenna as A5
+R3,repeat,Same box as R2
+R1,wrong_type,Junction box marked RRU Interface
+R2,wrong_type,Junction box marked RRU Interface
+R6,wrong_type,Marked as a tower-mounted amplifier (TMA)

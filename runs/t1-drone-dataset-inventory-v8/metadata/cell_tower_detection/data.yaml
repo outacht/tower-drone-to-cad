@@ -1,0 +1,14 @@
+names:
+- antenna
+- mw
+- rru
+nc: 3
+roboflow:
+  license: MIT
+  project: cell-tower-detection
+  url: https://universe.roboflow.com/merkutech-yulbl/cell-tower-detection/dataset/1
+  version: 1
+  workspace: merkutech-yulbl
+test: ../test/images
+train: ../train/images
+val: ../valid/images

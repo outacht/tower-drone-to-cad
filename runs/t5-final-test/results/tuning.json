@@ -1,0 +1,10 @@
+{
+ "model": "YOLO26s",
+ "option": "lr0.005",
+ "keep": true,
+ "ids": [
+  "YOLO26s-lr0.005_s0_86273968",
+  "YOLO26s-lr0.005_s1_86273968",
+  "YOLO26s-lr0.005_s2_86273968"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "mode": "train",
+ "id": "YOLO26s-lr0.005_s1_86273968",
+ "tag": "YOLO26s-lr0.005",
+ "seed": 1,
+ "weights": "/tmp/work/yolo26s.pt",
+ "epochs": 100,
+ "args": {
+  "imgsz": 640,
+  "batch": 16,
+  "optimizer": "SGD",
+  "lr0": 0.005,
+  "patience": 100,
+  "fliplr": 0.5,
+  "flipud": 0.0,
+  "degrees": 0.0,
+  "translate": 0.1,
+  "scale": 0.5,
+  "hsv_h": 0.015,
+  "hsv_s": 0.7,
+  "hsv_v": 0.4,
+  "mosaic": 1.0,
+  "close_mosaic": 10
+ },
+ "project": "/kaggle/working/results/runs",
+ "best": "/kaggle/working/results/runs/YOLO26s-lr0.005_s1_86273968/weights/best.pt",
+ "out": "/kaggle/working/results/YOLO26s-lr0.005_s1_86273968.json",
+ "epochs_run": 100,
+ "val": {
+  "map50": 0.7948712176019449,
+  "map5095": 0.5499390085357966,
+  "precision": 0.8359869765800232,
+  "recall": 0.7279111054478556,
+  "ap50": {
+   "antenna": 0.9091991585440992,
+   "mw": 0.8764512666121387,
+   "rru": 0.5989632276495968
+  },
+  "speed_ms": {
+   "preprocess": 1.117141812490748,
+   "inference": 14.76037815973541,
+   "loss": 0.0007084305858976828,
+   "postprocess": 0.3960808749828478
+  }
+ },
+ "minutes": 17.7,
+ "ultralytics": "8.4.264"
+}

@@ -1,0 +1,5 @@
+model,ms per photo (preprocess + inference + postprocess),photos per second,GPU
+YOLOv5s,17.9,56,Tesla T4
+YOLOv8s,19.4,51,Tesla T4
+YOLO26s,18.7,54,Tesla T4
+YOLO26s (lr0.005),18.7,54,Tesla T4

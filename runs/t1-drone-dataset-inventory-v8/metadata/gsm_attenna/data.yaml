@@ -1,0 +1,21 @@
+names:
+- '0'
+- '1'
+- '2'
+- GSM ANTENNA
+- MW
+- MWKW
+- Microwave
+- RF
+- RRU
+- antenna
+nc: 10
+roboflow:
+  license: Public Domain
+  project: gsm-attenna-g2xyc
+  url: https://universe.roboflow.com/harami-rdknl/gsm-attenna-g2xyc/dataset/1
+  version: 1
+  workspace: harami-rdknl
+test: ../test/images
+train: ../train/images
+val: ../valid/images

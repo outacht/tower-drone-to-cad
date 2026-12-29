@@ -1,0 +1,211 @@
+.block-container {
+    max-width: 1550px;
+    padding: 3.85rem 2.25rem 2.6rem;
+}
+.stApp, [data-testid="stHeader"] { background: #0c1521; }
+.stAppDeployButton { display: none; }
+
+[data-testid="stSidebar"] {
+    background: #101e2e;
+    border-right: 1px solid #283b51;
+}
+[data-testid="stSidebar"] [data-testid="stSidebarContent"] {
+    min-width: 0;
+}
+[data-testid="stSidebarUserContent"] { padding: 2.7rem 1.05rem 1.35rem; }
+.lab-brand {
+    display: flex;
+    align-items: center;
+    gap: .7rem;
+    margin: 0 0 .55rem;
+    padding: 0 .1rem 1rem;
+    border-bottom: 1px solid #2a3e54;
+}
+.lab-brand strong, .lab-brand small, .lab-model strong, .lab-model small { display: block; }
+.lab-brand strong { color: #f2f8ff; font-size: .96rem; letter-spacing: -.025em; }
+.lab-brand small { margin-top: .15rem; color: #9bb4cc; font-size: .69rem; }
+.lab-mark {
+    display: grid;
+    place-items: center;
+    flex: 0 0 34px;
+    height: 34px;
+    border: 1px solid #356f72;
+    border-radius: 8px;
+    background: #15373f;
+}
+.lab-mark i {
+    width: 17px;
+    height: 13px;
+    border: 2px solid #75e7d7;
+    transform: skewY(-17deg);
+}
+.st-key-lab_navigation [data-testid="stVerticalBlock"] { gap: .35rem; }
+.st-key-lab_navigation button {
+    justify-content: flex-start !important;
+    gap: .55rem;
+    text-align: left;
+    border-radius: 7px;
+    padding: .45rem .6rem;
+}
+.st-key-lab_navigation button > div { justify-content: flex-start; width: 100%; }
+.st-key-lab_navigation [data-testid="stBaseButton-secondary"] {
+    border-color: transparent;
+    background: transparent;
+    color: #b7cce1;
+}
+.st-key-lab_navigation [data-testid="stBaseButton-secondary"]:hover {
+    border-color: #3a586d;
+    background: #1a2e42;
+    color: #e3f1fc;
+}
+.st-key-lab_navigation [data-testid="stBaseButton-primary"] {
+    border-color: #367173;
+    background: #1d4249;
+    color: #a5f5eb;
+}
+.st-key-lab_navigation [data-testid="stBaseButton-primary"] p { color: #a5f5eb; }
+.lab-model {
+    display: flex;
+    gap: .55rem;
+    align-items: center;
+    margin-top: .5rem;
+    border: 1px solid #31465d;
+    border-radius: 8px;
+    padding: .62rem .64rem;
+    background: #14263a;
+}
+.lab-model strong { font-size: .78rem; color: #cde1f5; }
+.lab-model small { font-size: .69rem; color: #a7bed4; }
+.lab-indicator {
+    width: .45rem;
+    height: .45rem;
+    border-radius: 50%;
+    flex: 0 0 .45rem;
+    background: #f0ba71;
+}
+.lab-model.ready .lab-indicator { background: #68e3d4; }
+.st-key-lab_content [role="tablist"] { display: none; }
+.screen-title {
+    padding: .05rem 0 .7rem;
+    border-bottom: 1px solid #2a3e54;
+}
+.screen-title h1 {
+    padding: 0;
+    margin: 0 0 .25rem;
+    font-size: clamp(1.85rem, 3.35vw, 2.65rem);
+    line-height: 1.08;
+    letter-spacing: -.054em;
+    color: #ecf5ff;
+}
+.screen-title p, .workspace-heading p {
+    margin: 0;
+    color: #a6bed6;
+    font-size: 1rem;
+    line-height: 1.45;
+}
+.workspace-heading h2 {
+    margin: .1rem 0 .27rem;
+    padding: 0;
+    font-size: 1.5rem;
+    letter-spacing: -.035em;
+    color: #ecf5ff;
+}
+.st-key-result_photo, .st-key-photo_plan, .st-key-result_table, .st-key-cad_canvas, .st-key-cad_equipment,
+.st-key-study_protocol, .st-key-study_figure, [class*="st-key-demo_"] { background: #132235; }
+.st-key-result_photo h3, .st-key-photo_plan h3, .st-key-result_table h3, .st-key-cad_equipment h3 { font-size: 1.15rem; padding: 0; }
+.st-key-result_photo [data-testid="stImage"] img { max-height: 620px; object-fit: contain; }
+.step {
+    display: flex; gap: .8rem; height: 100%; padding: 1rem;
+    border: 1px solid #2c4055; border-radius: 9px; background: #132235;
+}
+.step b {
+    display: grid; place-items: center; flex: 0 0 2rem; height: 2rem;
+    border-radius: 50%; background: #1d4249; color: #a5f5eb;
+}
+.step h3 { margin: 0; padding: .2rem 0 .3rem; font-size: 1.05rem; color: #ecf5ff; }
+.step p { margin: 0; color: #b3c9de; font-size: .92rem; line-height: 1.45; }
+[data-testid="stMetric"] {
+    padding: .63rem .7rem;
+    background: #162a41;
+    border: 1px solid #2d4863;
+    border-radius: 7px;
+}
+[data-testid="stFileUploaderDropzone"] {
+    border: 1px dashed #527592;
+    background: #182b40;
+    padding: 1rem;
+    gap: .6rem;
+}
+[data-testid="stImage"] img { border-radius: 7px; }
+.st-key-lab_content button[data-testid="stBaseButton-primary"]:not(:disabled),
+.st-key-lab_content button[data-testid="stBaseButton-primary"]:not(:disabled) p { color: #09222a !important; }
+@media (max-width: 1250px) {
+    .block-container { padding-inline: 1.25rem; }
+}
+@media (max-width: 768px) {
+    .block-container { padding: 3.7rem .85rem 2rem; }
+    .st-key-lab_content [role="tablist"] { display: flex; border-bottom: 1px solid #2a3e54; margin-bottom: .5rem; }
+}
+.scan-view { margin: 0; border-radius: 9px; overflow: hidden; }
+.scan-photo { position: relative; line-height: 0; overflow: hidden; width: fit-content; margin: 0 auto; }
+.scan-photo img { display: block; max-width: 100%; max-height: 520px; }
+.scan-beam {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 2px;
+    opacity: 0;
+    pointer-events: none;
+    background: linear-gradient(90deg, #ff3c5700, #ff677d 12%, #ffbdc6 50%, #ff677d 88%, #ff3c5700);
+    box-shadow: 0 0 12px #ff3c57, 0 0 26px #ff304b;
+}
+.scan-beam::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 66px;
+    background: linear-gradient(0deg, #ff304948, #ff304900);
+}
+.scan-view[data-mode="demo"] .scan-beam { animation: scan-sweep 2.9s linear 1 both; }
+.scan-view[data-mode="processing"] .scan-beam { animation: scan-sweep 2.2s linear infinite; }
+@keyframes scan-sweep {
+    0% { top: 0%; opacity: 0; }
+    8% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { top: 100%; opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .scan-view:is([data-mode="demo"], [data-mode="processing"]) .scan-beam {
+        animation: none;
+        opacity: .8;
+        top: 50%;
+    }
+}
+
+.model-details h4 {
+    margin: .5rem 0 .16rem;
+    padding: 0;
+    color: #def0ff;
+    font-size: .8rem;
+}
+.model-details dl {
+    margin: 0 0 .75rem;
+}
+.model-details dl > div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: .45rem;
+    padding: .28rem 0;
+    border-bottom: 1px solid #2a4058;
+    font-size: .74rem;
+    line-height: 1.4;
+}
+.model-details dt { color: #a9c4dc; }
+.model-details dd {
+    margin: 0;
+    color: #e7f5ff;
+    overflow-wrap: anywhere;
+    font-variant-numeric: tabular-nums;
+}

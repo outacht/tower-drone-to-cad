@@ -1,0 +1,20 @@
+== antdet
+files: 4505 | distinct names: 1877
+no label file: 0 | label file present but no object: 0
+greyscale files: 4505 | polygon labels: 0
+image sizes: [((640, 640), 4505)]
+objects per file -> number of files: {1: 3460, 2: 793, 3: 252}
+files per name -> number of names: {1: 563, 3: 1314}
+folder test: 188 files, 188 names, 188 greyscale, 239 objects
+folder train: 3942 files, 1314 names, 3942 greyscale, 5076 objects
+folder valid: 375 files, 375 names, 375 greyscale, 487 objects
+== cell_tower_detection
+files: 2384 | distinct names: 248
+no label file: 0 | label file present but no object: 1026
+greyscale files: 0 | polygon labels: 303
+image sizes: [((640, 640), 2384)]
+objects per file -> number of files: {0: 1026, 1: 412, 2: 372, 3: 270, 4: 131, 5: 87, 6: 33, 7: 25, 8: 4, 9: 10, 10: 7, 12: 2, 13: 4, 16: 1}
+files per name -> number of names: {4: 74, 12: 174}
+folder test: 148 files, 37 names, 0 greyscale, 234 objects
+folder train: 2088 files, 174 names, 0 greyscale, 3103 objects
+folder valid: 148 files, 37 names, 0 greyscale, 245 objects

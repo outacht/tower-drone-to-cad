@@ -1,0 +1,27 @@
+[Unit]
+Description=Tower Inspection web app
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=tower-inspection
+WorkingDirectory=/opt/tower-inspection/app
+EnvironmentFile=/etc/tower-inspection.env
+Environment=HOME=/var/lib/tower-inspection YOLO_CONFIG_DIR=/var/lib/tower-inspection YOLO_OFFLINE=true OMP_NUM_THREADS=2
+# Give the memory of large photos back to the system after use.
+Environment=MALLOC_ARENA_MAX=2 MALLOC_MMAP_THRESHOLD_=131072 MALLOC_TRIM_THRESHOLD_=131072
+ExecStart=/opt/tower-inspection/venv/bin/streamlit run app.py --server.address ${TOWER_ADDRESS} --server.port ${TOWER_PORT} --server.headless true --server.fileWatcherType none --browser.gatherUsageStats false --client.showErrorDetails none
+Restart=always
+RestartSec=5
+# The machine is shared: this app gives way to the other programs.
+MemoryMax=2500M
+OOMScoreAdjust=800
+Nice=5
+StateDirectory=tower-inspection
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

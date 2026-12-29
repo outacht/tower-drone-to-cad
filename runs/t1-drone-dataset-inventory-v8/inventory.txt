@@ -1,0 +1,46 @@
+antdet metadata: version 1; license CC BY 4.0
+
+antdet: 4505 files, 1877 different original names
+   GSM Antenna               1698
+   Microwave Antenna         1386
+   RRU                       2718
+   License: CC BY 4.0
+  
+gsm_attenna metadata: version 1; license Public Domain
+
+gsm_attenna: 1593 files, 1440 different original names
+   0                         81
+   1                         556
+   2                         209
+   GSM ANTENNA               487
+   MW                        502
+   MWKW                      18
+   Microwave                 214
+   RF                        1318
+   RRU                       555
+   antenna                   2014
+   License: Public Domain
+  
+cell_tower_detection metadata: version 1; license MIT
+
+cell_tower_detection: 2384 files, 248 different original names
+   antenna                   1050
+   mw                        1144
+   rru                       1388
+   License: MIT
+  
+telecom_1 metadata: version 1; license Public Domain
+
+telecom_1: 1966 files, 1744 different original names
+   GSM ANTENNA               3173
+   MICROWAVE ANTENNA         2460
+   TOWER                     786
+   License: Public Domain
+  
+Photos found in both datasets (same visual fingerprint; near matches may be missed):
+   antdet / gsm_attenna: 207
+   antdet / cell_tower_detection: 0
+   antdet / telecom_1: 0
+   gsm_attenna / cell_tower_detection: 0
+   gsm_attenna / telecom_1: 734
+   cell_tower_detection / telecom_1: 0

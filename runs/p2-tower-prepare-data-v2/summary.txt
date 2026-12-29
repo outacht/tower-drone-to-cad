@@ -1,0 +1,17 @@
+FILES_ID: 8eb370c346
+files: 2384 | photos kept: 245 of 248 | tiles kept: 980 (688 are lightly edited copies) | changes logged: 128
+tiles without any box: 404
+boxes per tile: {0: 404, 1: 166, 2: 149, 3: 123, 4: 56, 5: 39, 6: 18, 7: 12, 8: 2, 9: 4, 10: 2, 12: 2, 13: 2, 16: 1}
+copy matching, margin to the second best answer: min 0.0003, median 0.0316
+black corners in kept tiles: mean 0.1% of the pixels
+class antenna: 462 boxes in 263 tiles, median size 13.2% of the tile side
+class mw: 510 boxes in 318 tiles, median size 11.1% of the tile side
+class rru: 610 boxes in 325 tiles, median size 7.4% of the tile side
+groups: 14 | largest: 74 photos | single photos: 1
+split (train / val / test / total):
+  Photos | 135 | 36 | 74 | 245
+  Tiles | 540 | 144 | 296 | 980
+  Groups | 10 | 3 | 1 | 14
+  antenna | 177 | 58 | 227 | 462
+  mw | 290 | 104 | 116 | 510
+  rru | 321 | 90 | 199 | 610

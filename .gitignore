@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+kaggle.json
+.streamlit/secrets.toml
+
+# Private: internal notes, and photos of real sites without a licence to share them
+AGENTS.md
+reports/
+test_photos/
+
+# Results: only the files behind the numbers and figures of the paper
+runs/*
+!runs/t1-drone-dataset-inventory-v8/
+!runs/t1b-drone-label-check-v1/
+!runs/d1-tower-3d-photos/
+!runs/p2-tower-prepare-data-v2/
+!runs/t3-tower-yolo-train/
+!runs/t5-final-test/
+!runs/d2-tower-3d-plan/
+runs/**/*.log
+runs/**/*.jpg
+runs/**/*.png
+!runs/t5-final-test/results/examples_*_test.jpg
+runs/d1-tower-3d-photos/photos.csv
+runs/**/mk*.py
+runs/d2-tower-3d-plan/*.pdf
+
+# Built by scripts/
+figures/

@@ -1,0 +1,47 @@
+{
+ "mode": "eval",
+ "id": "test_YOLO26s-lr0.005_s0_86273968",
+ "tag": "YOLO26s-lr0.005",
+ "seed": 0,
+ "best": "/kaggle/working/results/runs/YOLO26s-lr0.005_s0_86273968/weights/best.pt",
+ "args": {
+  "imgsz": 640,
+  "batch": 16,
+  "optimizer": "SGD",
+  "lr0": 0.005,
+  "patience": 100,
+  "fliplr": 0.5,
+  "flipud": 0.0,
+  "degrees": 0.0,
+  "translate": 0.1,
+  "scale": 0.5,
+  "hsv_h": 0.015,
+  "hsv_s": 0.7,
+  "hsv_v": 0.4,
+  "mosaic": 1.0,
+  "close_mosaic": 10
+ },
+ "split": "test",
+ "batch": 16,
+ "plots": true,
+ "project": "/kaggle/working/results/eval",
+ "out": "/kaggle/working/results/test_YOLO26s-lr0.005_s0_86273968.json",
+ "result": {
+  "map50": 0.6057939058047901,
+  "map5095": 0.4004629889920518,
+  "precision": 0.7152233250755784,
+  "recall": 0.5634951680462335,
+  "ap50": {
+   "antenna": 0.7749841207087841,
+   "mw": 0.6927685788680717,
+   "rru": 0.3496290178375142
+  },
+  "speed_ms": {
+   "preprocess": 1.1708807364750493,
+   "inference": 11.315285270269227,
+   "loss": 0.0012071723053727387,
+   "postprocess": 0.5706602702797976
+  }
+ },
+ "ultralytics": "8.4.264"
+}

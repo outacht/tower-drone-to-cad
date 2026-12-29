@@ -1,0 +1,18 @@
+[Unit]
+Description=Tower Inspection public HTTPS address (Cloudflare quick tunnel)
+After=network-online.target tower-inspection.service
+Wants=network-online.target tower-inspection.service
+
+[Service]
+DynamicUser=yes
+StateDirectory=tower-inspection-tunnel
+Environment=HOME=/var/lib/tower-inspection-tunnel
+ExecStart=/opt/tower-inspection/cloudflared tunnel --no-autoupdate --url http://127.0.0.1:8601
+Restart=always
+RestartSec=20
+NoNewPrivileges=yes
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

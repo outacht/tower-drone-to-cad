@@ -1,0 +1,14 @@
+names:
+- GSM ANTENNA
+- MICROWAVE ANTENNA
+- TOWER
+nc: 3
+roboflow:
+  license: Public Domain
+  project: telecom-1-enupo
+  url: https://universe.roboflow.com/fntplt/telecom-1-enupo/dataset/1
+  version: 1
+  workspace: fntplt
+test: ../test/images
+train: ../train/images
+val: ../valid/images
